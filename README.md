@@ -1,6 +1,6 @@
 ## 💫 About Me:
 
-🔭 I’m currently working on:<br>Building solutions that solve small real-world problems.<br><br>👯 I’m looking to collaborate on:<br>Projects involving AI integration, web apps, or automation tools that improve everyday workflows.<br><br>🤝 I’m looking for help with:<br>Exploring advanced DevOps practices and scalable deployments.<br><br>⚡ Fun fact:<br>I love idli more than dosai.
+🔭 I’m currently working on:<br>Building solutions that solve small real-world problems.<br><br>👯 I’m looking to collaborate on:<br>Projects involving AI integration, web apps, or automation tools that improve everyday workflows.<br><br>⚡ Fun fact:<br>I love idli more than dosai.
 
 ---
 
